@@ -295,6 +295,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Dashboard</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./simulador.html"> 
+<span class="menu-text">Simulador</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./resultados.html"> 
 <span class="menu-text">Resultados</span></a>
   </li>  
@@ -373,12 +377,27 @@ ul.task-list li input[type="checkbox"] {
 <nav class="dash-nav" id="dash-nav" aria-label="Figuras"></nav>
 <div id="dash-figuras"></div>
 
+<section class="dash-fig" id="explorador-correlaciones">
+  <div class="dash-cab">
+    <div><div class="kicker">Explorador</div><h2 class="anchored">Correlaciones entre las variables del modelo</h2>
+    <p>Haz clic en una celda del mapa de calor para ver la nube de puntos de ese par de variables. Las correlaciones son las del artículo (muestra completa, <i>N</i> = 2 303) y son solo descriptivas: X1, X3, C1 y C2 se repiten entre fondos cada mes.</p></div>
+    <div class="dash-acciones"><a class="boton" href="figuras/estaticas/figura4_mapa_correlaciones.png" target="_blank" rel="noopener">PNG del repositorio</a></div>
+  </div>
+  <div class="expl-grid">
+    <div id="expl-mapa" class="expl-panel"></div>
+    <div class="expl-panel"><div id="expl-titulo" class="expl-titulo"></div><div id="expl-nube"></div></div>
+  </div>
+  <div class="expl-pistas" id="expl-pistas"></div>
+</section>
+
+<div id="dash-figuras-2"></div>
+
 </div>
 <script>
 (function () {
   const FIGS = [
     { id: "figura-01-limite-vs-exterior", n: "Figura 1", t: "Límite operativo de inversión en el exterior y porcentaje de la cartera invertido en el exterior por tipo de fondo, 2010–2025", h: 640, png: "figura1_limite_vs_exterior.png",
-      d: "El límite subió por escalones de 24 % a 50 % entre enero de 2010 y setiembre de 2018. Usa los botones «2010–2018» y «Todo» o la barra inferior para recorrer el periodo." },
+      d: "El límite subió por escalones de 24 % a 50 % entre enero de 2010 y setiembre de 2018. Usa los botones de periodo o la barra inferior para recorrer los años." },
     { id: "figura-02-rentabilidad-acumulada", n: "Figura 2", t: "Índice sintético de rentabilidad acumulada por tipo de fondo (diciembre de 2009 = 100)", h: 560, png: "figura2_rentabilidad_acumulada.png",
       d: "Al cierre de 2025 el índice llegó a 257.3, 276.2 y 267.0 en los fondos 1, 2 y 3; la mayor caída ocurrió en marzo de 2020." },
     { id: "figura-03-distribucion-rentabilidad", n: "Figura 3", t: "Distribución de la rentabilidad mensual por tipo de fondo", h: 500, png: "figura3_distribucion_rentabilidad.png",
@@ -387,14 +406,15 @@ ul.task-list li input[type="checkbox"] {
       d: "Relación simple y descriptiva: la rentabilidad se mueve con la bolsa mundial (r = .685) y la de Lima (r = .679)." },
     { id: "figura-05-coeficientes-robustez", n: "Figura 5", t: "Coeficientes e intervalos de confianza al 95 % de X1, X2 y X3 en las especificaciones de robustez", h: 780, png: "figura7_coeficientes_robustez.png",
       d: "Ningún coeficiente del límite es significativo al 5 %; el del tipo de cambio es positivo y significativo al 1 % en todas las especificaciones salvo el Fondo 1." },
-    { id: "figura-R1-mapa-correlaciones", n: "Repositorio", t: "Mapa de calor de las correlaciones de Pearson entre las variables del modelo", h: 580, png: "figura4_mapa_correlaciones.png",
-      d: "El límite y el % en el exterior crecieron juntos (r = .612); el tipo de cambio se correlaciona negativamente con ambas bolsas." },
     { id: "figura-R2-correlacion-por-fondo", n: "Repositorio", t: "Correlación de la rentabilidad mensual con cada variable explicativa, por tipo de fondo", h: 600, png: "figura6_correlacion_por_fondo.png",
       d: "Correlaciones simples por tipo de fondo, solo descriptivas." },
   ];
-  document.getElementById("dash-nav").innerHTML = FIGS.map(f =>
-    `<a href="#${f.id}"><span>${f.n}</span>${f.t.split(",")[0].split(" por ")[0]}</a>`).join("");
-  document.getElementById("dash-figuras").innerHTML = FIGS.map(f => `
+  const nav = FIGS.filter(f => !f.id.includes("-R")).map(f => [f.id, f.n, f.t])
+    .concat([["explorador-correlaciones", "Explorador", "Correlaciones"]], FIGS.filter(f => f.id.includes("-R")).map(f => [f.id, f.n, f.t]));
+  document.getElementById("dash-nav").innerHTML = nav.map(([id, n, t]) =>
+    `<a href="#${id}"><span>${n}</span>${t.split(",")[0].split(" por ")[0]}</a>`).join("")
+    + `<a href="simulador.html" class="dash-nav-sim"><span>Nuevo</span>Simulador de escenarios</a>`;
+  const tarjeta = f => `
     <section class="dash-fig" id="${f.id}">
       <div class="dash-cab">
         <div><div class="kicker">${f.n}</div><h2>${f.t}</h2><p>${f.d}</p></div>
@@ -404,9 +424,13 @@ ul.task-list li input[type="checkbox"] {
         </div>
       </div>
       <iframe src="figuras/interactivas/${f.id}.html?incrustado" title="${f.n}: ${f.t}" loading="lazy" style="height:${f.h}px"></iframe>
-    </section>`).join("");
+    </section>`;
+  document.getElementById("dash-figuras").innerHTML = FIGS.filter(f => !f.id.includes("-R")).map(tarjeta).join("");
+  document.getElementById("dash-figuras-2").innerHTML = FIGS.filter(f => f.id.includes("-R")).map(tarjeta).join("");
 })();
 </script>
+<script src="figuras/interactivas/plotly.min.js"></script>
+<script src="assets/explorador.js"></script>
 
 
 
