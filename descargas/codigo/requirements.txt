@@ -1,0 +1,15 @@
+# Python 3.11.9 — librerías usadas por 01_extraccion_api.py a 04_analisis.py
+requests==2.34.2
+pandas==3.1.1
+numpy==2.4.6
+yfinance==1.8.0
+xlrd==2.0.2
+openpyxl==3.1.5
+lxml==6.1.3
+pdfplumber==0.11.10
+python-dotenv==1.2.4
+# 04_analisis.py
+statsmodels==0.15.0
+linearmodels==7.1
+matplotlib==3.11.2
+scipy==1.17.1

@@ -1,0 +1,10 @@
+Estado de Git al iniciar el proyecto web
+Fecha: 2026-11-27 10:21:03 -0500
+Commit: 7a3cab99ae08981dc677f0c6fcaf6c90bb1c799e
+Mensaje: Estructura de entrega (numeral 2.5): carpetas N.º 1, N.º 2 y N.º 3
+Fecha del commit: 2026-11-27 09:03:05 -0500
+Rama: main
+Archivos versionados: 568
+Cambios pendientes: 0
+SHA-256 base procesada: f896a5e13d6d5eb00c7b8db72c39ec962f88a5262192250ad28600b4d68e9a23
+Push al repo del curso: bloqueado (solo local)

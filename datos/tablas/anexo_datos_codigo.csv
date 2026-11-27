@@ -1,0 +1,19 @@
+Elemento,Detalle
+Repositorio,https://github.com/jhunior20/afp-limite-inversion-exterior-peru
+Código,"codigo/01_extraccion_api.py, 02_scraping_web.py, 03_limpieza_datos.py y 04_analisis.py, ejecutados en ese orden"
+Entorno,Python 3.11.9; versiones de las librerías en requirements.txt
+X3 (API BCRPData),https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01216PM/json/2009-12/2025-12
+C2 (API BCRPData),https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD38026MD/json/2009-12-01/2025-12-31
+C1 (yfinance),"yf.download(""ACWI"", start=""2009-12-01"", end=""2026-01-01"", interval=""1d"", auto_adjust=True)"
+"Y y X2, 2015-2025 (SBS)",https://intranet2.sbs.gob.pe/estadistica/financiera/{AÑO}/{Mes}/FP-1359-{mm}{AÑO}.XLS y FP-1356-{mm}{AÑO}.XLS
+"Y y X2, 2009-2014 (SBS)",https://intranet2.sbs.gob.pe/estadistica/spp/{AÑO}/{Mes}/FP-1231-{mm}{AÑO}.ZIP
+X1 (Internet Archive),Índice https://web.archive.org/cdx/search/cdx y descarga desde https://web.archive.org/web/{marca}id_/{URL oficial}
+Contraste de X2 (API BCRPData),https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01198MM/json/2009-12/2025-12
+Ventana y fecha de corte,FECHA_INICIO = 2009-12-01; FECHA_CORTE = 2025-12-31 (dic-2009 solo como mes base)
+Fechas de extracción,API y SBS: 2026-11-05; circulares y PN01198MM: 2026-11-19
+Base procesada,datos_procesados/datos_procesados_2024200505K.csv (2303 filas x 12 columnas)
+SHA-256 de la base,f896a5e13d6d5eb00c7b8db72c39ec962f88a5262192250ad28600b4d68e9a23
+Diccionario,datos_procesados/diccionario_variables.csv (también .xlsx y .md)
+Copias de las circulares,"datos_crudos/datos_crudos_bcrp_circulares_2024200505K.csv (URL oficial, URL de la copia, fecha de captura y SHA-256 de cada PDF)"
+Verificaciones,docs/verificacion/ y datos_procesados/registro_exclusiones.csv
+Semilla,505 (CIPS con 2000 réplicas; desplazamiento visual de puntos de X1)

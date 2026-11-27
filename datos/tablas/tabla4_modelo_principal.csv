@@ -1,0 +1,18 @@
+Variable,(1) MCO agrupado (DK),(2) Efectos fijos (EE clásicos),"(3) Efectos fijos (DK), principal"
+X1: Límite operativo,-0.0166,-0.0183***,-0.0183
+,(0.0116),(0.0059),(0.0119)
+X2: % en el exterior (t−1),0.0015,0.0015,0.0015
+,(0.0048),(0.0040),(0.0065)
+X3: Var. tipo de cambio,0.3144***,0.3142***,0.3142***
+,(0.0700),(0.0208),(0.0700)
+C1: Bolsa mundial (ACWI),0.3028***,0.3028***,0.3028***
+,(0.0244),(0.0086),(0.0245)
+C2: Bolsa de Lima (BVL),0.1985***,0.1984***,0.1984***
+,(0.0184),(0.0059),(0.0184)
+Constante,0.7828,—,—
+,(0.4767),,
+Observaciones,2303,2303,2303
+Unidades AFP-fondo,15,15,15
+R² (within para EF),.655,.656,.656
+Efectos fijos AFP-fondo,No,Sí,Sí
+Errores estándar,Driscoll-Kraay (ancho de banda 4),Clásicos,Driscoll-Kraay (ancho de banda 4)

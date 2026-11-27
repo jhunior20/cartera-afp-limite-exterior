@@ -1,0 +1,26 @@
+Elemento del artículo,Contenido,Archivo en salidas/
+Tabla 1,Variables del modelo,tabla_metodos_variables.csv y .tex
+Figura 1,Límite operativo y % en el exterior por tipo de fondo,figura1_limite_vs_exterior.png
+Figura 2,Índice sintético de rentabilidad acumulada,figura2_rentabilidad_acumulada.png
+Tabla 2,Estadísticos descriptivos,tabla1_descriptivos.csv y .tex
+Figura 3,Distribución de la rentabilidad por tipo de fondo,figura3_distribucion_rentabilidad.png
+Figura 4,Rentabilidad frente a cada variable explicativa,figura5_dispersion_Y_vs_explicativas.png
+Tabla 3,Pruebas de diagnóstico,tabla3a_diagnosticos_resumen.csv y .tex
+Tabla 4,Modelo principal y especificaciones de referencia,tabla4_modelo_principal.csv y .tex
+Figura 5,Coeficientes de las especificaciones de robustez,figura7_coeficientes_robustez.png
+Tabla A1,"Datos, código y verificación",anexo_datos_codigo.csv y .tex
+Tabla A2,Operacionalización de las variables,tablaA2_operacionalizacion.csv y .tex
+Tabla A3,Cronología del límite operativo,tablaA1_cronologia_limite.csv y .tex
+Tabla A4,Correspondencia entre el artículo y los archivos,anexo_correspondencia_archivos.csv y .tex
+Citada en el texto,Matriz de correlaciones,tabla2_correlaciones.csv y .tex
+Citada en el texto,Prueba CIPS con distintos rezagos,tabla3b_cips_sensibilidad_rezagos.csv y .tex
+Citada en el texto,Todas las especificaciones de robustez,tabla5_robustez.csv y .tex
+Citada en el texto,Límite por tramos,tabla6_robustez_x1_por_tramos.csv y .tex
+Solo repositorio,Descriptivos por fondo,tabla1b_descriptivos_por_fondo.csv y .tex
+Solo repositorio,Correlaciones por fondo,tabla2b_correlaciones_por_fondo.csv y .tex
+Solo repositorio,Diagnósticos completos,tabla3_diagnosticos.csv y .tex
+Solo repositorio,Selección de robustez,tabla5a_robustez_seleccion.csv y .tex
+Solo repositorio,Cobertura del panel,tablaA3_cobertura_panel.csv y .tex
+Solo repositorio,Mapa de correlaciones,figura4_mapa_correlaciones.png
+Solo repositorio,Correlaciones por fondo (figura),figura6_correlacion_por_fondo.png
+Solo repositorio,Resumen de resultados,resumen_resultados.txt

@@ -1,0 +1,8 @@
+Prueba,Aplicada a,H0 o criterio,Estadístico,p,Decisión al 5 %
+Colinealidad (VIF máximo),X1: Límite operativo,VIF < 10,1.60,,Sin colinealidad grave
+CD de Pesaran,Residuos EF,Independencia transversal,47.83,< .001,Se rechaza H0
+Wooldridge,Residuos en diferencias,Sin autocorrelación de primer orden,14.08,.002,Se rechaza H0
+CIPS (rezagos por AIC),Y: Rentabilidad log. mensual del valor cuota,Raíz unitaria,-10.37,< .001,Se rechaza H0
+CIPS (rezagos por AIC),X2: % en el exterior (t−1),Raíz unitaria,-2.39,.043,No concluyente: depende del rezago (tabla 3b)
+ADF,X1: Límite operativo,Raíz unitaria,-3.31,.015,Se rechaza H0
+Wald robusto (DK),Efectos fijos AFP-fondo,α_1 = … = α_N,82.69,< .001,Se rechaza H0

@@ -1,0 +1,388 @@
+{
+ "fig1_fondo1_ene2010": 12.9,
+ "fig1_fondo1_dic2025": 48.4,
+ "fig1_fondo2_ene2010": 19.5,
+ "fig1_fondo2_dic2025": 50.2,
+ "fig1_fondo3_ene2010": 26.5,
+ "fig1_fondo3_dic2025": 58.7,
+ "fig1_fondo3_max": [
+  67.0,
+  "ene-2016"
+ ],
+ "fig2_indice_final_fondo1": 257.3,
+ "fig2_rentab_mar2020_fondo1": -11.05,
+ "fig2_indice_final_fondo2": 276.2,
+ "fig2_rentab_mar2020_fondo2": -11.51,
+ "fig2_indice_final_fondo3": 267.0,
+ "fig2_rentab_mar2020_fondo3": -14.76,
+ "fig2_fondo3_dic2019_mar2020": [
+  180.6,
+  149.4
+ ],
+ "fig3_fondo3": {
+  "N": 766,
+  "media": 0.51,
+  "DE": 3.32
+ },
+ "fig3_fondo2": {
+  "N": 769,
+  "media": 0.53,
+  "DE": 2.19
+ },
+ "fig3_fondo1": {
+  "N": 768,
+  "media": 0.49,
+  "DE": 1.66
+ },
+ "fig4_r_X1_limite": -0.01,
+ "fig4_r_X2_pct_ext_lag1": 0.005,
+ "fig4_r_X3_var_tc": -0.125,
+ "fig4_r_C1_rent_acwi": 0.685,
+ "fig4_r_C2_rent_igbvl": 0.679,
+ "fig5_coefs": {
+  "Principal: EF + DK | X1_limite": [
+   -0.0183,
+   0.12488540742587155
+  ],
+  "Principal: EF + DK | X2_pct_ext_lag1": [
+   0.0015,
+   0.8176442498960949
+  ],
+  "Principal: EF + DK | X3_var_tc": [
+   0.3142,
+   7.574211656882701e-06
+  ],
+  "Principal: EF + DK | C1_rent_acwi": [
+   0.3028,
+   4.23588994918159e-34
+  ],
+  "Principal: EF + DK | C2_rent_igbvl": [
+   0.1984,
+   1.7419898779668615e-26
+  ],
+  "Sin 2020-2021 (retiros) | X1_limite": [
+   -0.0218,
+   0.07395632934651811
+  ],
+  "Sin 2020-2021 (retiros) | X2_pct_ext_lag1": [
+   0.0063,
+   0.32640524226633905
+  ],
+  "Sin 2020-2021 (retiros) | X3_var_tc": [
+   0.2896,
+   7.176904916786559e-05
+  ],
+  "Sin 2020-2021 (retiros) | C1_rent_acwi": [
+   0.3053,
+   5.373185115534199e-34
+  ],
+  "Sin 2020-2021 (retiros) | C2_rent_igbvl": [
+   0.1778,
+   1.1548834810950741e-22
+  ],
+  "Solo Fondo 1 (conservador) | X1_limite": [
+   0.0032,
+   0.8245815590022243
+  ],
+  "Solo Fondo 1 (conservador) | X2_pct_ext_lag1": [
+   -0.0105,
+   0.16124829721255932
+  ],
+  "Solo Fondo 1 (conservador) | X3_var_tc": [
+   0.0519,
+   0.6153754239031413
+  ],
+  "Solo Fondo 1 (conservador) | C1_rent_acwi": [
+   0.2209,
+   3.308920122364361e-10
+  ],
+  "Solo Fondo 1 (conservador) | C2_rent_igbvl": [
+   0.072,
+   0.001883506882209433
+  ],
+  "Solo Fondo 2 (mixto) | X1_limite": [
+   -0.0194,
+   0.1785737962632646
+  ],
+  "Solo Fondo 2 (mixto) | X2_pct_ext_lag1": [
+   0.003,
+   0.796991599981074
+  ],
+  "Solo Fondo 2 (mixto) | X3_var_tc": [
+   0.3081,
+   7.612184598863806e-06
+  ],
+  "Solo Fondo 2 (mixto) | C1_rent_acwi": [
+   0.3159,
+   2.064122602244846e-30
+  ],
+  "Solo Fondo 2 (mixto) | C2_rent_igbvl": [
+   0.1713,
+   2.027978611446617e-19
+  ],
+  "Solo Fondo 3 (crecimiento) | X1_limite": [
+   -0.0301,
+   0.08084208240698815
+  ],
+  "Solo Fondo 3 (crecimiento) | X2_pct_ext_lag1": [
+   0.0096,
+   0.4444621608994437
+  ],
+  "Solo Fondo 3 (crecimiento) | X3_var_tc": [
+   0.5745,
+   3.072818124047707e-16
+  ],
+  "Solo Fondo 3 (crecimiento) | C1_rent_acwi": [
+   0.3717,
+   1.337556361132662e-19
+  ],
+  "Solo Fondo 3 (crecimiento) | C2_rent_igbvl": [
+   0.3523,
+   7.159055849621467e-36
+  ],
+  "Sin Horizonte | X1_limite": [
+   -0.0167,
+   0.16797973004037314
+  ],
+  "Sin Horizonte | X2_pct_ext_lag1": [
+   0.0005,
+   0.9388241649489286
+  ],
+  "Sin Horizonte | X3_var_tc": [
+   0.3241,
+   4.361957548510037e-06
+  ],
+  "Sin Horizonte | C1_rent_acwi": [
+   0.3047,
+   4.2197106600232925e-33
+  ],
+  "Sin Horizonte | C2_rent_igbvl": [
+   0.1972,
+   3.977387984213113e-24
+  ],
+  "Solo 3 AFP completas (balanceado) | X1_limite": [
+   -0.0191,
+   0.12017999760372591
+  ],
+  "Solo 3 AFP completas (balanceado) | X2_pct_ext_lag1": [
+   0.0035,
+   0.6081333886222484
+  ],
+  "Solo 3 AFP completas (balanceado) | X3_var_tc": [
+   0.3157,
+   3.970034710918564e-06
+  ],
+  "Solo 3 AFP completas (balanceado) | C1_rent_acwi": [
+   0.2985,
+   7.219225244296555e-34
+  ],
+  "Solo 3 AFP completas (balanceado) | C2_rent_igbvl": [
+   0.1985,
+   2.4782020820573205e-26
+  ],
+  "4 AFP vigentes desde oct-2013 (balanceado) | X1_limite": [
+   -0.0273,
+   0.1347446949332
+  ],
+  "4 AFP vigentes desde oct-2013 (balanceado) | X2_pct_ext_lag1": [
+   -0.0006,
+   0.9327149306145534
+  ],
+  "4 AFP vigentes desde oct-2013 (balanceado) | X3_var_tc": [
+   0.3589,
+   2.4265377788495063e-06
+  ],
+  "4 AFP vigentes desde oct-2013 (balanceado) | C1_rent_acwi": [
+   0.3047,
+   2.890987331062185e-23
+  ],
+  "4 AFP vigentes desde oct-2013 (balanceado) | C2_rent_igbvl": [
+   0.1945,
+   5.626603556759014e-15
+  ],
+  "Sin abr-2022 ni dic-2022 | X1_limite": [
+   -0.0196,
+   0.10590726179314837
+  ],
+  "Sin abr-2022 ni dic-2022 | X2_pct_ext_lag1": [
+   0.0019,
+   0.7743318517522982
+  ],
+  "Sin abr-2022 ni dic-2022 | X3_var_tc": [
+   0.3195,
+   6.261770111195038e-06
+  ],
+  "Sin abr-2022 ni dic-2022 | C1_rent_acwi": [
+   0.3052,
+   3.3911166326321943e-34
+  ],
+  "Sin abr-2022 ni dic-2022 | C2_rent_igbvl": [
+   0.1991,
+   9.388259403439792e-27
+  ],
+  "X1 con vigencia aproximada al mes siguiente | X1_limite": [
+   -0.0181,
+   0.11817477010515517
+  ],
+  "X1 con vigencia aproximada al mes siguiente | X2_pct_ext_lag1": [
+   0.0015,
+   0.8158703087476783
+  ],
+  "X1 con vigencia aproximada al mes siguiente | X3_var_tc": [
+   0.314,
+   7.803529809635308e-06
+  ],
+  "X1 con vigencia aproximada al mes siguiente | C1_rent_acwi": [
+   0.3026,
+   5.527015177722669e-34
+  ],
+  "X1 con vigencia aproximada al mes siguiente | C2_rent_igbvl": [
+   0.1985,
+   1.7136556442483195e-26
+  ],
+  "Ene-2010 a ago-2018 (con X1) | X1_limite": [
+   -0.0317,
+   0.0995417123820984
+  ],
+  "Ene-2010 a ago-2018 (con X1) | X2_pct_ext_lag1": [
+   0.0102,
+   0.5128013393489678
+  ],
+  "Ene-2010 a ago-2018 (con X1) | X3_var_tc": [
+   0.3878,
+   0.002051975260168987
+  ],
+  "Ene-2010 a ago-2018 (con X1) | C1_rent_acwi": [
+   0.3326,
+   4.898564273679152e-19
+  ],
+  "Ene-2010 a ago-2018 (con X1) | C2_rent_igbvl": [
+   0.1706,
+   4.785152538581325e-13
+  ],
+  "Set-2018 a dic-2025 (sin X1) | X1_limite": [
+   null,
+   null
+  ],
+  "Set-2018 a dic-2025 (sin X1) | X2_pct_ext_lag1": [
+   -0.0007,
+   0.9518257891920261
+  ],
+  "Set-2018 a dic-2025 (sin X1) | X3_var_tc": [
+   0.267,
+   0.00023482007821021256
+  ],
+  "Set-2018 a dic-2025 (sin X1) | C1_rent_acwi": [
+   0.2582,
+   1.385035960647923e-25
+  ],
+  "Set-2018 a dic-2025 (sin X1) | C2_rent_igbvl": [
+   0.2489,
+   1.0582299358439703e-24
+  ],
+  "X2 con rezago de 2 meses | X1_limite": [
+   -0.019,
+   0.09773944624035903
+  ],
+  "X2 con rezago de 2 meses | X2_pct_ext_lag1": [
+   -0.0006,
+   0.9302345686164963
+  ],
+  "X2 con rezago de 2 meses | X3_var_tc": [
+   0.308,
+   1.2016742931575607e-05
+  ],
+  "X2 con rezago de 2 meses | C1_rent_acwi": [
+   0.2971,
+   1.3571435074647173e-33
+  ],
+  "X2 con rezago de 2 meses | C2_rent_igbvl": [
+   0.2006,
+   2.9423020457148647e-27
+  ],
+  "X2 con rezago de 3 meses | X1_limite": [
+   -0.0193,
+   0.11111059087577387
+  ],
+  "X2 con rezago de 3 meses | X2_pct_ext_lag1": [
+   -0.0004,
+   0.9528980719570338
+  ],
+  "X2 con rezago de 3 meses | X3_var_tc": [
+   0.3085,
+   1.1246170355784233e-05
+  ],
+  "X2 con rezago de 3 meses | C1_rent_acwi": [
+   0.2965,
+   9.008616870335567e-34
+  ],
+  "X2 con rezago de 3 meses | C2_rent_igbvl": [
+   0.2011,
+   1.887239608400804e-27
+  ],
+  "X2 en primeras diferencias: ΔX2(t−1) | X1_limite": [
+   -0.0194,
+   0.052969637115383446
+  ],
+  "X2 en primeras diferencias: ΔX2(t−1) | X2_pct_ext_lag1": [
+   0.0118,
+   0.5805017446087318
+  ],
+  "X2 en primeras diferencias: ΔX2(t−1) | X3_var_tc": [
+   0.3072,
+   1.2655827890058759e-05
+  ],
+  "X2 en primeras diferencias: ΔX2(t−1) | C1_rent_acwi": [
+   0.2972,
+   1.465992601729024e-33
+  ],
+  "X2 en primeras diferencias: ΔX2(t−1) | C2_rent_igbvl": [
+   0.2007,
+   3.0260516004956987e-27
+  ],
+  "Ancho de banda DK = 6 | X1_limite": [
+   -0.0183,
+   0.11750787095729417
+  ],
+  "Ancho de banda DK = 6 | X2_pct_ext_lag1": [
+   0.0015,
+   0.8097666840960893
+  ],
+  "Ancho de banda DK = 6 | X3_var_tc": [
+   0.3142,
+   1.529911827505656e-05
+  ],
+  "Ancho de banda DK = 6 | C1_rent_acwi": [
+   0.3028,
+   2.3942814311335437e-32
+  ],
+  "Ancho de banda DK = 6 | C2_rent_igbvl": [
+   0.1984,
+   1.2859790544486747e-24
+  ],
+  "Ancho de banda DK = 8 | X1_limite": [
+   -0.0183,
+   0.08518749679661698
+  ],
+  "Ancho de banda DK = 8 | X2_pct_ext_lag1": [
+   0.0015,
+   0.796706414213933
+  ],
+  "Ancho de banda DK = 8 | X3_var_tc": [
+   0.3142,
+   2.5564854884700957e-05
+  ],
+  "Ancho de banda DK = 8 | C1_rent_acwi": [
+   0.3028,
+   1.4371317994536187e-30
+  ],
+  "Ancho de banda DK = 8 | C2_rent_igbvl": [
+   0.1984,
+   6.379917072173334e-23
+  ]
+ },
+ "figR1_r_X1_limite_X2_pct_ext_lag1": 0.612,
+ "figR1_r_X3_var_tc_C1_rent_acwi": -0.344,
+ "figR1_r_X3_var_tc_C2_rent_igbvl": -0.305,
+ "verificacion": "OK: todas las cifras coinciden con el artículo"
+}

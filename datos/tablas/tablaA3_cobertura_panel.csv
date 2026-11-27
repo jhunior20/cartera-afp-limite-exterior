@@ -1,0 +1,18 @@
+AFP,Fondo,Primer mes,Último mes,Observaciones,Filas no incluidas,Detalle de filas no incluidas,Panel balanceado
+Integra,1,ene-2010,dic-2025,192,0,—,Sí
+Integra,2,ene-2010,dic-2025,192,0,—,Sí
+Integra,3,ene-2010,dic-2025,192,0,—,Sí
+Prima,1,ene-2010,dic-2025,192,0,—,Sí
+Prima,2,ene-2010,dic-2025,192,0,—,Sí
+Prima,3,ene-2010,dic-2025,192,0,—,Sí
+Profuturo,1,ene-2010,dic-2025,192,0,—,Sí
+Profuturo,2,ene-2010,dic-2025,192,0,—,Sí
+Profuturo,3,ene-2010,dic-2025,192,0,—,Sí
+Horizonte,1,ene-2010,jul-2013,43,1,ago-2013: Mes incompleto,No
+Horizonte,2,ene-2010,jul-2013,43,1,ago-2013: Mes incompleto,No
+Horizonte,3,ene-2010,jul-2013,43,1,ago-2013: Mes incompleto,No
+Habitat,1,ago-2013,dic-2025,149,2,jun-2013: Primer mes de operación; jul-2013: Fondo sin cartera en el mes anterior (total = 0),No
+Habitat,2,jul-2013,dic-2025,150,1,jun-2013: Primer mes de operación,No
+Habitat,3,oct-2013,dic-2025,147,4,jun-2013: Primer mes de operación; jul-2013: Fondo sin cartera en el mes (total = 0); ago-2013: Fondo sin cartera en el mes (total = 0); set-2013: Fondo sin cartera en el mes anterior (total = 0),No
+Total panel principal,,ene-2010,dic-2025,2303,10,3 sin mes previo (paso 10a) y 7 exclusiones (paso 10b),
+Subtotal panel balanceado,,ene-2010,dic-2025,1728,0,"Integra, Prima, Profuturo",Sí

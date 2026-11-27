@@ -1,0 +1,11 @@
+periodo,afp,fondo,paso,motivo
+2013-06,Habitat,1,Paso 10a (cálculo de Y),Primer mes de operación: sin valor cuota del mes anterior (rentabilidad no calculable)
+2013-06,Habitat,2,Paso 10a (cálculo de Y),Primer mes de operación: sin valor cuota del mes anterior (rentabilidad no calculable)
+2013-06,Habitat,3,Paso 10a (cálculo de Y),Primer mes de operación: sin valor cuota del mes anterior (rentabilidad no calculable)
+2013-07,Habitat,1,Paso 10b (reglas de exclusión),Fondo sin cartera en el mes anterior (total = 0): X2 rezagado no definido
+2013-07,Habitat,3,Paso 10b (reglas de exclusión),Fondo sin cartera en el mes (total = 0): rentabilidad no definida
+2013-08,Habitat,3,Paso 10b (reglas de exclusión),Fondo sin cartera en el mes (total = 0): rentabilidad no definida
+2013-09,Habitat,3,Paso 10b (reglas de exclusión),Fondo sin cartera en el mes anterior (total = 0): X2 rezagado no definido
+2013-08,Horizonte,1,Paso 10b (reglas de exclusión),Mes incompleto: último valor cuota válido antes del cierre del sistema
+2013-08,Horizonte,2,Paso 10b (reglas de exclusión),Mes incompleto: último valor cuota válido antes del cierre del sistema
+2013-08,Horizonte,3,Paso 10b (reglas de exclusión),Mes incompleto: último valor cuota válido antes del cierre del sistema

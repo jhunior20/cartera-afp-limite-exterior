@@ -1,0 +1,7 @@
+Variable,Rol,Definición
+Y: Rentabilidad log. mensual del valor cuota,Dependiente,Rentabilidad logarítmica mensual nominal del valor cuota en soles
+X1: Límite operativo,Explicativa de interés,Límite operativo de inversión en el exterior vigente al cierre del mes
+X2: % en el exterior (t−1),"Explicativa, potencialmente endógena","% de la cartera invertido en el exterior, rezagado un mes"
+X3: Var. tipo de cambio,Explicativa,Variación mensual del tipo de cambio S/ por US$
+C1: Bolsa mundial (ACWI),Control,"Rendimiento mensual de la bolsa mundial (ACWI, en US$)"
+C2: Bolsa de Lima (BVL),Control,Rendimiento mensual del Índice General BVL

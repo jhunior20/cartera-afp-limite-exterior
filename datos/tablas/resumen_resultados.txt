@@ -1,0 +1,29 @@
+RESUMEN DEL MODELO PRINCIPAL (EF + Driscoll-Kraay, ancho de banda 4)
+N = 2303 | unidades = 15 | R² within = .656
+
+X1: Límite operativo             b = -0.0183  EE = 0.0119  p = .125    IC95 = [-0.0417; 0.0051]
+X2: % en el exterior (t−1)       b =  0.0015  EE = 0.0065  p = .818    IC95 = [-0.0113; 0.0143]
+X3: Var. tipo de cambio          b =  0.3142  EE = 0.0700  p < .001    IC95 = [0.1769; 0.4515]
+C1: Bolsa mundial (ACWI)         b =  0.3028  EE = 0.0245  p < .001    IC95 = [0.2548; 0.3508]
+C2: Bolsa de Lima (BVL)          b =  0.1984  EE = 0.0184  p < .001    IC95 = [0.1624; 0.2345]
+
+CD de Pesaran: p < .001 (|ρ| medio = .57) | Wooldridge: p = .002 | ADF de X1: p = .015
+Wald robusto de efectos fijos: χ²(14) = 82.69, p < .001
+CIPS Y (rezagos por AIC): p < .001 -> Se rechaza H0
+CIPS X2(t−1) (rezagos por AIC): p = .043 -> No concluyente: depende del rezago (tabla 3b)
+  Sensibilidad CIPS X2(t−1), rezagos fijos: rechaza H0 al 5 % con 0, 1; no la rechaza con 2, 3, 4.
+Robustez con ΔX2(t−1): b = 0.0118, p = .581. ¿Misma decisión al 5 % que X2(t−1) en el modelo principal (p = .818)? Sí.
+
+Sin Horizonte (N = 2174): X1 b = -0.0167, p = .168 | X2(t−1) b = 0.0005, p = .939
+Solo 3 AFP completas (balanceado) (N = 1728): X1 b = -0.0191, p = .120 | X2(t−1) b = 0.0035, p = .608
+4 AFP vigentes desde oct-2013 (balanceado) (N = 1764): X1 b = -0.0273, p = .135 | X2(t−1) b = -0.0006, p = .933
+Sin abr-2022 ni dic-2022 (N = 2279): X1 b = -0.0196, p = .106 | X2(t−1) b = 0.0019, p = .774
+X1 con vigencia aproximada al mes siguiente (N = 2303): X1 b = -0.0181, p = .118 | X2(t−1) b = 0.0015, p = .816
+Índice sintético a dic-2025 (dic-2009 = 100): Fondo 1 = 257.3, Fondo 2 = 276.2, Fondo 3 = 267.0
+
+DATOS PARA LAS NOTAS DE TABLAS Y FIGURAS
+Asteriscos: * p < .10, ** p < .05, *** p < .01 (calculados con los p-valores sin redondear)
+Errores estándar: Driscoll-Kraay, núcleo de Bartlett, ancho de banda 4 (sensibilidad: 6, 8)
+CIPS: subpanel balanceado de 9 AFP-fondo x 192 meses; rezagos 0-4 (AIC); 2000 réplicas Monte Carlo; semilla 505
+Exclusión de sensibilidad X2: abr-2022, dic-2022 (X2 rezagado de mar-2022, nov-2022)
+Correlaciones: Correlaciones descriptivas: no se reporta significancia, porque X1, X3, C1 y C2 se repiten entre fondos cada mes y las observaciones no son independientes.

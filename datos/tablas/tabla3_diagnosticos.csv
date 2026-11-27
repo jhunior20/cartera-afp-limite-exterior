@@ -1,0 +1,16 @@
+Prueba,Aplicada a,Estadístico,p,Nota
+Colinealidad (VIF),X1: Límite operativo,1.60,,Referencia: VIF < 10
+Colinealidad (VIF),X2: % en el exterior (t−1),1.60,,Referencia: VIF < 10
+Colinealidad (VIF),X3: Var. tipo de cambio,1.17,,Referencia: VIF < 10
+Colinealidad (VIF),C1: Bolsa mundial (ACWI),1.42,,Referencia: VIF < 10
+Colinealidad (VIF),C2: Bolsa de Lima (BVL),1.38,,Referencia: VIF < 10
+Dependencia transversal (CD de Pesaran),Residuos EF,47.83,< .001,H0: independencia; |ρ| medio = .57; 96 pares
+Autocorrelación (Wooldridge),Residuos en diferencias,14.08,.002,"H0: sin AR(1); F(1, 14)"
+Raíz unitaria (CIPS),Y: Rentabilidad log. mensual del valor cuota,-10.37,< .001,H0: raíz unitaria; rezagos por AIC (0-4; elegidos 0-2); VC 5 % = -2.36
+Raíz unitaria (CIPS),X2: % en el exterior (t−1),-2.39,.043,H0: raíz unitaria; rezagos por AIC (0-4; elegidos 0-4); VC 5 % = -2.36
+"Raíz unitaria (ADF, serie común)",X1: Límite operativo,-3.31,.015,H0: raíz unitaria
+"Raíz unitaria (ADF, serie común)",X3: Var. tipo de cambio,-14.03,< .001,H0: raíz unitaria
+"Raíz unitaria (ADF, serie común)",C1: Bolsa mundial (ACWI),-15.42,< .001,H0: raíz unitaria
+"Raíz unitaria (ADF, serie común)",C2: Bolsa de Lima (BVL),-11.84,< .001,H0: raíz unitaria
+Efectos fijos (F convencional),Efectos fijos AFP-fondo,0.42,.968,H0: α_1 = … = α_N; supone errores independientes
+Efectos fijos (Wald robusto),Efectos fijos AFP-fondo,82.69,< .001,"H0: α_1 = … = α_N; χ²(14); DK, ancho de banda 4"

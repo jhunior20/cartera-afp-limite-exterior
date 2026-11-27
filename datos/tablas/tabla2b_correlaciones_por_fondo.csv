@@ -1,0 +1,16 @@
+Variable,Fondo,r (descriptiva)
+X1: Límite operativo,Fondo 1 (conservador),-.024
+X1: Límite operativo,Fondo 2 (mixto),-.008
+X1: Límite operativo,Fondo 3 (crecimiento),-.005
+X2: % en el exterior (t−1),Fondo 1 (conservador),-.031
+X2: % en el exterior (t−1),Fondo 2 (mixto),-.012
+X2: % en el exterior (t−1),Fondo 3 (crecimiento),.034
+X3: Var. tipo de cambio,Fondo 1 (conservador),-.221
+X3: Var. tipo de cambio,Fondo 2 (mixto),-.131
+X3: Var. tipo de cambio,Fondo 3 (crecimiento),-.083
+C1: Bolsa mundial (ACWI),Fondo 1 (conservador),.669
+C1: Bolsa mundial (ACWI),Fondo 2 (mixto),.766
+C1: Bolsa mundial (ACWI),Fondo 3 (crecimiento),.701
+C2: Bolsa de Lima (BVL),Fondo 1 (conservador),.525
+C2: Bolsa de Lima (BVL),Fondo 2 (mixto),.709
+C2: Bolsa de Lima (BVL),Fondo 3 (crecimiento),.797
